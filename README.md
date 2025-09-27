@@ -1,35 +1,12 @@
 # gray-scale
 
-This template should help get you started developing with Vue 3 in Vite.
+## 简介
 
-## Recommended IDE Setup
+- 该项目为重庆大学多媒体技术课程实验课——灰度图转换的实现
+- 该网页实现了本地图片上传和预览，以及四种灰度图转换算法
+  - 加权平均算法
+  - 平均值算法
+  - 最大值算法
+  - 最小值算法
+- 网页基于`Vue3`开发，使用npm版本为  `v22.18.0`
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
